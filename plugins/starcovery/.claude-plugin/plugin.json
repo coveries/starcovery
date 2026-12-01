@@ -1,0 +1,16 @@
+{
+  "name": "starcovery",
+  "displayName": "Starcovery",
+  "version": "1.0.0",
+  "description": "Find Instagram and TikTok creators, then hire and pay them from one brief",
+  "author": {
+    "name": "Starcovery LLC",
+    "url": "https://www.starcovery.com"
+  },
+  "homepage": "https://www.starcovery.com/agents",
+  "repository": "https://github.com/starcovery/claude-plugins",
+  "privacyPolicyUrl": "https://www.starcovery.com/privacy",
+  "termsOfServiceUrl": "https://www.starcovery.com/terms",
+  "license": "MIT",
+  "keywords": ["creators", "influencers", "instagram", "tiktok", "campaigns"]
+}

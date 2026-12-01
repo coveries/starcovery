@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "starcovery": {
+      "type": "http",
+      "url": "https://www.starcovery.com/api/mcp"
+    }
+  }
+}

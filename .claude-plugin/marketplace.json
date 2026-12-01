@@ -1,0 +1,17 @@
+{
+  "name": "coveries",
+  "description": "Claude plugins from Starcovery LLC",
+  "owner": {
+    "name": "Starcovery LLC",
+    "url": "https://www.starcovery.com"
+  },
+  "plugins": [
+    {
+      "name": "starcovery",
+      "source": "./plugins/starcovery",
+      "description": "Find Instagram and TikTok creators, then hire and pay them from one brief",
+      "category": "marketing",
+      "homepage": "https://www.starcovery.com/agents"
+    }
+  ]
+}
