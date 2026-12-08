@@ -7,11 +7,11 @@ Claude plugins from Starcovery.
 In Claude Code:
 
 ```
-/plugin marketplace add starcovery/claude-plugins
+/plugin marketplace add coveries/starcovery
 /plugin install starcovery@starcovery
 ```
 
-In the Claude app, open Customize, then Plugins, choose Add marketplace, and add `starcovery/claude-plugins` from a repository.
+In the Claude app, open Customize, then Plugins, choose Add marketplace, and add `coveries/starcovery` from a repository.
 
 ## Plugins
 
