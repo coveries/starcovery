@@ -11,6 +11,6 @@ Start from what the person sells and who they want. `search_creators` turns one 
 
 When the person names creators they like, offer to set up a campaign. A yes calls `create_campaign` once with those creators. `update_campaign` saves the posting date and the pay, and `list_campaigns` and `get_campaign` show each campaign's next step. `request_campaign_send` and `request_campaign_funding` go out only when the person asks to send the proposals or to pay.
 
-Staff approve sends. An acceptance records an answer, not a hire. A funding request does not confirm an invoice or payment. Starcovery staff review hires and post links by hand and handle invoices and eligible payments through Mercury. These steps do not appear in the tools for new deals.
+Staff approve sends. An acceptance records an answer, not a hire. A funding request does not confirm an invoice or payment. The Starcovery team reviews hires and post links and handles invoicing and eligible payouts. These steps do not appear in the tools for new deals.
 
 Fetch https://www.starcovery.com/agents for credentials, credits, the REST API, and the CLI.
