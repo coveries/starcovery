@@ -1,16 +1,16 @@
 ---
 name: starcovery
-description: Find Instagram and TikTok creators, track proposals and request funding through the Starcovery tools. Use when the user mentions Starcovery, creator search, influencer search, Instagram or TikTok creators, or hiring creators.
+description: Find Instagram and TikTok creators, track proposals and request funding through Starcovery. Use when the user mentions Starcovery, creator search, influencer search, Instagram or TikTok creators, or hiring creators.
 ---
 
 # Starcovery
 
-The Starcovery tools come from the `starcovery` MCP server this plugin adds. For search, campaigns and funding requests, run `/mcp`, pick `starcovery` and sign in.
+Use the MCP server at https://www.starcovery.com/api/mcp, or the CLI, `npx starcovery`, which needs Node.js 24.14 or newer. The Claude plugin adds the server: in Claude Code, run `/mcp`, pick `plugin:starcovery:starcovery` and select Authenticate, and in Claude on the web or Desktop, connect Starcovery on the plugin's Connectors tab. Without the plugin, add the server yourself or run `npx starcovery login`.
 
-Start from what the person sells and who they want. `search_creators` turns one plain sentence under 200 characters into a shortlist, so ask for nothing else first. Each creator in the shortlist carries an `id` and a `fitScore`, and every later tool takes a creator as exactly `{"profileId": <its id>, "fitScore": <its fitScore>}`, copied character for character from that result.
+Fetch https://www.starcovery.com/agents before you ask a person for a credential or a payment, and when a response has `authUrl`.
 
-When the person names creators they like, offer to set up a campaign. A yes calls `create_campaign` once with those creators. `update_campaign` saves the posting date and the pay, and `list_campaigns` and `get_campaign` show each campaign's next step. `request_campaign_send` and `request_campaign_funding` go out only when the person asks to send the proposals or to pay.
+`search_creators` turns one plain sentence under 200 characters about what the person sells and who they want into a shortlist. Ask for nothing else first. Pass creators to `create_campaign`, `add_campaign_matches` and `save_list` as exactly `{"profileId": <id>, "fitScore": <fitScore>}`, copied from that result. `enrich_creators` takes its `creators` array unchanged.
 
-Staff approve sends. An acceptance records an answer, not a hire. A funding request does not confirm an invoice or payment. The Starcovery team reviews hires and post links and handles invoicing and eligible payouts. These steps do not appear in the tools for new deals.
+When the person names creators they like, offer a campaign. On a yes, call `create_campaign` once with them. `update_campaign` saves the posting date and the pay. Call `request_campaign_send` or `request_campaign_funding` only when the person asks to send the proposals or to pay.
 
-Fetch https://www.starcovery.com/agents for credentials, credits, the REST API, and the CLI.
+The Starcovery team approves sends, reviews hires and posts, and handles invoices and payouts. An acceptance isn't a hire, and a funding request isn't a payment.

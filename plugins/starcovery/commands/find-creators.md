@@ -1,4 +1,5 @@
 ---
+name: find-creators
 description: Find Instagram and TikTok creators for what you sell
 argument-hint: what you sell and who you want
 ---
