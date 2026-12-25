@@ -8,6 +8,9 @@ In Claude Code:
 
 ```
 /plugin marketplace add coveries/starcovery
+```
+
+```
 /plugin install starcovery@starcovery
 ```
 
