@@ -9,7 +9,7 @@ Use the MCP server at https://www.starcovery.com/api/mcp, or the CLI, `npx starc
 
 Fetch https://www.starcovery.com/agents before you ask a person for a credential or a payment, and when a response has `authUrl`.
 
-`search_creators` turns one plain sentence under 200 characters about what the person sells and who they want into a shortlist. Ask for nothing else first. Pass creators to `create_campaign`, `add_campaign_matches` and `save_list` as exactly `{"profileId": <id>, "fitScore": <fitScore>}`, copied from that result. `enrich_creators` takes its `creators` array unchanged.
+`search_creators` turns one plain sentence under 200 characters about what the person sells and who they want into a shortlist. Ask for nothing else first. Pass creators to `create_campaign`, `add_campaign_matches` and `save_list` as exactly `{"profileId": <id>, "fitScore": <fitScore>}`, copied from that result. `enrich_creators` takes only its `shortlistId`.
 
 When the person names creators they like, offer a campaign. On a yes, call `create_campaign` once with them. `update_campaign` saves the posting date and the pay. Call `request_campaign_send` or `request_campaign_funding` only when the person asks to send the proposals or to pay.
 
